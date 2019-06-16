@@ -4,4 +4,4 @@
 
 ***
 
-## [network-service stack](https://github.com/hackffm/SpaceShuttle/wiki/Stack---network-service)
+* [network-service stack](https://github.com/hackffm/SpaceShuttle/wiki/Stack---network-service)
