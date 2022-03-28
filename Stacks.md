@@ -2,6 +2,7 @@ The basic design principle is, design function as a software hardware module. Fo
 
 ## The minimum stack configuration
 * Wheel drive stack
+** Raspi IP: 10.0.10.11
 * Power supply stack
 * Network service provider stack
 * Root node stack
@@ -9,6 +10,7 @@ The basic design principle is, design function as a software hardware module. Fo
 ## Example of other stacks
 * LIDAR scanner stack
 * Camera stack
+** Raspi IP: 10.0.10.10
 * Kinect stack
 * Manipulator stack
 * Transportation stack
