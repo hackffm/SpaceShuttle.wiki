@@ -16,8 +16,8 @@ Listening on port 9090
 
 BOM
 
-1x [Makerbase](https://github.com/makerbase-mks/MKS-GEN_L) MKS GEN L 1.0
-4x Pololu DRV8825 Stepper Motor Driver Carrier, High Current
+- 1x [Makerbase](https://github.com/makerbase-mks/MKS-GEN_L) MKS GEN L 1.0
+- 4x Pololu DRV8825 Stepper Motor Driver Carrier, High Current
 1x Raspberry PI 3
 1x DC/DC Step-Down to 5V for Raspberry PI
 2x Aluminumprofil 20x20 B-type 265mm
