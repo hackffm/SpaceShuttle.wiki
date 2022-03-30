@@ -1,4 +1,4 @@
-
+![](https://raw.githubusercontent.com/hackffm/SpaceShuttle/master/doc/wiki_images/mermaid-diagram-20220330215816.svg)
 
 ```mermaid
 graph TD
