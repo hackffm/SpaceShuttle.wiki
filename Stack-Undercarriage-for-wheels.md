@@ -2,9 +2,7 @@
 
 ## Motor Driver
 
-### Arduino
-
-Motordriver used
+[Makerbase](https://github.com/makerbase-mks/MKS-GEN_L) MKS GEN L 1.0
 
 [Arduino Code](https://github.com/hackffm/SpaceShuttle/tree/master/stacks/undercarriage/src/SpaceShuttleDrive) on the motor driver recieves through Serial over USB the commands directly from the drivery.py
 
